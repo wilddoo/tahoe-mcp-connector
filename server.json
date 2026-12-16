@@ -1,0 +1,41 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "us.wilddoo/tahoe",
+  "title": "Tahoe Data Connector",
+  "description": "Free lookups for AI assistants: SEC Form D, Census, IRS, FDA and company registers.",
+  "version": "1.2.0",
+  "websiteUrl": "https://wilddoo.us/platform/tahoe/?ref=github",
+  "repository": {
+    "url": "https://github.com/wilddoo/tahoe-mcp-connector",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://wilddoo.us/assets/images/logos/tahoe-connector-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://wilddoo.us/assets/images/logos/tahoe-connector-icon-1024.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "1024x1024"
+      ]
+    },
+    {
+      "src": "https://wilddoo.us/assets/images/logos/tahoe-connector-icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.wilddoo.us/mcp?ref=github"
+    }
+  ]
+}

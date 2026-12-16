@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tahoe": {
+      "type": "http",
+      "url": "https://mcp.wilddoo.us/mcp?ref=github"
+    }
+  }
+}
