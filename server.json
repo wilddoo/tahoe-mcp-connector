@@ -4,7 +4,7 @@
   "title": "Tahoe Data Connector",
   "description": "Free lookups for AI assistants: SEC Form D, Census, IRS, FDA and company registers.",
   "version": "1.2.0",
-  "websiteUrl": "https://wilddoo.us/platform/tahoe/?ref=github",
+  "websiteUrl": "https://wilddoo.us/platform/tahoe/?ref=mcp-registry",
   "repository": {
     "url": "https://github.com/wilddoo/tahoe-mcp-connector",
     "source": "github"
@@ -35,7 +35,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.wilddoo.us/mcp?ref=github"
+      "url": "https://mcp.wilddoo.us/mcp?ref=mcp-registry"
     }
   ]
 }
